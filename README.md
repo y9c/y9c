@@ -23,13 +23,13 @@ single-base-resolution RNA modification detection (`m⁵C` · `m⁶A` · `Ψ`) a
 
 <p><a href="https://github.com/y9c/m6A-SACseq"><b>m6A-SACseq</b></a> <a href="https://github.com/y9c/m6A-SACseq"><img src="https://img.shields.io/github/stars/y9c/m6A-SACseq?style=flat-square&color=yellow" alt="stars" /></a> <a href="https://github.com/y9c/m6A-SACseq"><img src="https://img.shields.io/badge/since-2022-17a2b8?style=flat-square" alt="since 2022" /></a><br /><small>Optimized protocol &amp; pipeline for m⁶A-SAC-seq</small></p>
 
-<p><a href="https://github.com/y9c/m6A-CAMseq"><b>m6A-CAMseq</b></a> <a href="https://github.com/y9c/m6A-CAMseq"><img src="https://img.shields.io/github/stars/y9c/m6A-CAMseq?style=flat-square&color=yellow" alt="stars" /></a><br /><small>Pipeline for m⁶A-CAM-seq</small></p>
+<p><a href="https://github.com/y9c/m6A-CAMseq"><b>m6A-CAMseq</b></a> <a href="https://github.com/y9c/m6A-CAMseq"><img src="https://img.shields.io/github/stars/y9c/m6A-CAMseq?style=flat-square&color=yellow" alt="stars" /></a> <a href="https://github.com/y9c/m6A-CAMseq"><img src="https://img.shields.io/badge/since-2024-17a2b8?style=flat-square" alt="since 2024" /></a><br /><small>Pipeline for m⁶A-CAM-seq</small></p>
 
 <p><a href="https://github.com/y9c/m6A-eTAMseq"><b>m6A-eTAMseq</b></a> <a href="https://github.com/y9c/m6A-eTAMseq"><img src="https://img.shields.io/github/stars/y9c/m6A-eTAMseq?style=flat-square&color=yellow" alt="stars" /></a><br /><small>Enzymatic method for assaying m⁶A at single-base resolution</small></p>
 
-<p><a href="https://github.com/y9c/pseudoU-PUMseq"><b>pseudoU-PUMseq</b></a> <a href="https://github.com/y9c/pseudoU-PUMseq"><img src="https://img.shields.io/github/stars/y9c/pseudoU-PUMseq?style=flat-square&color=yellow" alt="stars" /></a><br /><small>Ψ-PUMseq pipeline for pseudouridine detection</small></p>
+<p><a href="https://github.com/y9c/pseudoU-PUMseq"><b>pseudoU-PUMseq</b></a> <a href="https://github.com/y9c/pseudoU-PUMseq"><img src="https://img.shields.io/github/stars/y9c/pseudoU-PUMseq?style=flat-square&color=yellow" alt="stars" /></a> <a href="https://github.com/y9c/pseudoU-PUMseq"><img src="https://img.shields.io/badge/since-2024-17a2b8?style=flat-square" alt="since 2024" /></a><br /><small>Ψ-PUMseq pipeline for pseudouridine detection</small></p>
 
-<p><a href="https://github.com/y9c/dichromat"><b>dichromat</b></a> <a href="https://github.com/y9c/dichromat"><img src="https://img.shields.io/github/stars/y9c/dichromat?style=flat-square&color=yellow" alt="stars" /></a> <a href="https://github.com/y9c/dichromat"><img src="https://img.shields.io/badge/new-2026-2ea44f?style=flat-square" alt="new" /></a><br /><small>Containerized conversion sequencing (eTAM-seq, CAM-seq, GLORI, BS-seq): mapping → site-calling → reporting</small></p>
+<p><a href="https://github.com/y9c/dichromat"><b>dichromat</b></a> <a href="https://github.com/y9c/dichromat"><img src="https://img.shields.io/github/stars/y9c/dichromat?style=flat-square&color=yellow" alt="stars" /></a><br /><small>Containerized conversion sequencing (eTAM-seq, CAM-seq, GLORI, BS-seq): mapping → site-calling → reporting</small></p>
 
 
 <h2 align="center">🔬 Other bioinformatics analysis pipelines</h2>
@@ -49,23 +49,23 @@ single-base-resolution RNA modification detection (`m⁵C` · `m⁶A` · `Ψ`) a
 
 <p><a href="https://github.com/y9c/countmut"><b>countmut</b></a> <a href="https://github.com/y9c/countmut"><img src="https://img.shields.io/github/stars/y9c/countmut?style=flat-square&color=yellow" alt="stars" /></a> <a href="https://github.com/y9c"><img src="https://img.shields.io/badge/active-2ea44f?style=flat-square" alt="active" /></a><br /><small>Unified ultra-fast strand-aware mutation counter — C core + Python wrapper; fuses pileup &amp; read-walk counting, mate-overlap dedup, samtools-style <code>-e</code>/<code>-p</code> filters, base-count &amp; allele/VCF output</small></p>
 
-<p><a href="https://github.com/y9c/coralsnake"><b>coralsnake</b></a> <a href="https://github.com/y9c/coralsnake"><img src="https://img.shields.io/github/stars/y9c/coralsnake?style=flat-square&color=yellow" alt="stars" /></a><br /><small>Exon-aware RNA analysis pipeline — splice-aware BAM liftover, site/variant annotation, metagene &amp; motif analysis (successor to <code>metagene</code> &amp; <code>variant</code>)</small></p>
+<p><a href="https://github.com/y9c/coralsnake"><b>coralsnake</b></a> <a href="https://github.com/y9c/coralsnake"><img src="https://img.shields.io/github/stars/y9c/coralsnake?style=flat-square&color=yellow" alt="stars" /></a> <a href="https://github.com/y9c/coralsnake"><img src="https://img.shields.io/badge/since-2024-17a2b8?style=flat-square" alt="since 2024" /></a><br /><small>Exon-aware RNA analysis pipeline — splice-aware BAM liftover, site/variant annotation, metagene &amp; motif analysis (successor to <code>metagene</code> &amp; <code>variant</code>)</small></p>
 
 <p><a href="https://github.com/y9c/sanger"><b>sanger</b></a> <a href="https://github.com/y9c/sanger"><img src="https://img.shields.io/github/stars/y9c/sanger?style=flat-square&color=yellow" alt="stars" /></a> <a href="https://github.com/y9c/sanger"><img src="https://img.shields.io/badge/since-2018-17a2b8?style=flat-square" alt="since 2018" /></a><br /><small>Sanger sequencing toolkit — chromatogram visualization, mutation calling, QC, base-calling, trimming, assembly &amp; export (CLI + Python + MCP)</small></p>
 
-<p><a href="https://github.com/y9c/cutseq"><b>cutseq</b></a> <a href="https://github.com/y9c/cutseq"><img src="https://img.shields.io/github/stars/y9c/cutseq?style=flat-square&color=yellow" alt="stars" /></a><br /><small>Trim sequencing adapters from NGS data automatically</small></p>
+<p><a href="https://github.com/y9c/cutseq"><b>cutseq</b></a> <a href="https://github.com/y9c/cutseq"><img src="https://img.shields.io/github/stars/y9c/cutseq?style=flat-square&color=yellow" alt="stars" /></a> <a href="https://github.com/y9c/cutseq"><img src="https://img.shields.io/badge/since-2024-17a2b8?style=flat-square" alt="since 2024" /></a><br /><small>Trim sequencing adapters from NGS data automatically</small></p>
 
-<p><a href="https://github.com/y9c/igvplot"><b>igvplot</b></a> <a href="https://github.com/y9c/igvplot"><img src="https://img.shields.io/github/stars/y9c/igvplot?style=flat-square&color=yellow" alt="stars" /></a> <a href="https://github.com/y9c/igvplot"><img src="https://img.shields.io/badge/new-2026-2ea44f?style=flat-square" alt="new" /></a><br /><small>IGV-style BAM read pileup / coverage / gene-feature / sashimi plots in matplotlib (pysam + dna_features_viewer), with per-base mismatch &amp; epigenetic-modification detail</small></p>
+<p><a href="https://github.com/y9c/igvplot"><b>igvplot</b></a> <a href="https://github.com/y9c/igvplot"><img src="https://img.shields.io/github/stars/y9c/igvplot?style=flat-square&color=yellow" alt="stars" /></a><br /><small>IGV-style BAM read pileup / coverage / gene-feature / sashimi plots in matplotlib (pysam + dna_features_viewer), with per-base mismatch &amp; epigenetic-modification detail</small></p>
 
-<p><a href="https://github.com/y9c/webblast"><b>webblast</b></a><br /><small>NCBI BLAST client CLI — submit, poll &amp; cache web BLAST searches with colored output</small></p>
+<p><a href="https://github.com/y9c/webblast"><b>webblast</b></a> <a href="https://github.com/y9c/webblast"><img src="https://img.shields.io/badge/since-2024-17a2b8?style=flat-square" alt="since 2024" /></a><br /><small>NCBI BLAST client CLI — submit, poll &amp; cache web BLAST searches with colored output</small></p>
 
 <p><small><b>Utilities &amp; experiments</b></small></p>
 
-<p><a href="https://github.com/y9c/llmtop"><b>llmtop</b></a> <a href="https://github.com/y9c/llmtop"><img src="https://img.shields.io/badge/new-2026-2ea44f?style=flat-square" alt="new" /></a><br /><small>Real-time terminal dashboard for LLM inference servers (GPU, throughput, speculative decoding)</small></p>
+<p><a href="https://github.com/y9c/llmtop"><b>llmtop</b></a><br /><small>Real-time terminal dashboard for LLM inference servers (GPU, throughput, speculative decoding)</small></p>
 
 <p><a href="https://github.com/y9c/hey"><b>hey</b></a> <a href="https://github.com/y9c/hey"><img src="https://img.shields.io/github/stars/y9c/hey?style=flat-square&color=yellow" alt="stars" /></a> <a href="https://github.com/y9c/hey"><img src="https://img.shields.io/badge/since-2018-17a2b8?style=flat-square" alt="since 2018" /></a><br /><small>Some useful / useless commands</small></p>
 
-<p><a href="https://github.com/y9c/graph-easy-py"><b>graph-easy-py</b></a> <a href="https://github.com/y9c/graph-easy-py"><img src="https://img.shields.io/badge/new-2026-2ea44f?style=flat-square" alt="new" /></a><br /><small>Python port of <a href="https://github.com/ironcamel/Graph-Easy">Graph::Easy</a> — render graphs as ASCII art</small></p>
+<p><a href="https://github.com/y9c/graph-easy-py"><b>graph-easy-py</b></a><br /><small>Python port of <a href="https://github.com/ironcamel/Graph-Easy">Graph::Easy</a> — render graphs as ASCII art</small></p>
 
 </td>
 </tr>
